@@ -10,10 +10,11 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        background: '#0d0d0d',
-        accent: '#0ea5a4',      // 🎨 BRAND: your primary accent color
-        surface: '#1a1a1a',
-        surface2: '#242424',
+        background: '#0a0a0f',
+        accent: '#a855f7',      // 🎨 BRAND: ChaiAI purple
+        accent2: '#ec4899',
+        surface: '#14141e',
+        surface2: '#1e1e2e',
         muted: '#6b7280',
       },
     },

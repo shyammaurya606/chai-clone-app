@@ -249,6 +249,10 @@ function RootLayout() {
                         <Stack.Protected guard={!!isAuthed && onboardingCompleted === true}>
                           <Stack.Screen name="(tabs)" />
                           <Stack.Screen name="detail/[id]" />
+                          <Stack.Screen name="character/[id]" options={{ animation: 'slide_from_right' }} />
+                          <Stack.Screen name="chat/[id]" options={{ animation: 'slide_from_right' }} />
+                          <Stack.Screen name="create-character" options={{ animation: 'slide_from_bottom' }} />
+                          <Stack.Screen name="search" />
                           <Stack.Screen name="settings" />
                           <Stack.Screen name="support" />
                         </Stack.Protected>
