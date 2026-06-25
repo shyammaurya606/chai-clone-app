@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "MyApp",
-    "slug": "my-app",
+    "name": "ChaiAI",
+    "slug": "chai-clone",
     "version": "1.0.0",
     "orientation": "portrait",
-    "scheme": "myapp",
+    "scheme": "chaiclone",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "splash": {

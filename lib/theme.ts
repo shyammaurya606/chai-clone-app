@@ -1,32 +1,27 @@
 /**
- * 🎨 BRAND — central theme constants.
+ * 🎨 CHAI Clone — Brand Theme
  *
- * Change ACCENT (and the matching tailwind.config.js color) to rebrand the
- * entire app in one edit. All components import from here instead of
- * hardcoding color strings.
- *
- * Steps to rebrand:
- *   1. Change ACCENT below to your hex color
- *   2. Change the `accent` key in tailwind.config.js to the same hex
- *   3. Optionally change BG for a different dark shade
+ * CHAI-inspired dark theme with vibrant purple/pink accent.
  */
 
 // ── Primary brand color ───────────────────────────────────────────────────────
-// 🎨 Change this one value to rebrand the whole app
-export const ACCENT = '#0ea5a4'           // teal — swap to your primary brand color
+export const ACCENT = '#a855f7'           // vibrant purple — CHAI-like brand
 
-// Derived from ACCENT — adjust opacity as needed
-export const ACCENT_DIM = 'rgba(14,165,164,0.12)'
-export const ACCENT_BORDER = 'rgba(14,165,164,0.30)'
-export const ACCENT_GLOW = 'rgba(14,165,164,0.20)'
-// Text color on dark background using accent tone
-export const ACCENT_LIGHT = '#5eead4'
+// Derived from ACCENT
+export const ACCENT_DIM = 'rgba(168,85,247,0.14)'
+export const ACCENT_BORDER = 'rgba(168,85,247,0.35)'
+export const ACCENT_GLOW = 'rgba(168,85,247,0.22)'
+export const ACCENT_LIGHT = '#d8b4fe'
+
+// Secondary accent — warm pink for gradients
+export const ACCENT2 = '#ec4899'
+export const ACCENT2_DIM = 'rgba(236,72,153,0.14)'
 
 // ── Backgrounds ───────────────────────────────────────────────────────────────
-export const BG = '#0d0d0d'        // main app background
-export const SURFACE = '#1a1a1a'        // cards, inputs
-export const SURFACE2 = '#242424'        // elevated surface (sheet panels, etc.)
-export const SURFACE3 = '#2e2e2e'        // even more elevated
+export const BG = '#0a0a0f'              // deep dark
+export const SURFACE = '#14141e'         // cards, inputs
+export const SURFACE2 = '#1e1e2e'        // elevated surface
+export const SURFACE3 = '#272738'        // even more elevated
 
 // ── Text ──────────────────────────────────────────────────────────────────────
 export const TEXT_PRIMARY = '#ffffff'
@@ -48,3 +43,7 @@ export const SUCCESS = '#4ade80'
 export const TAB_ACTIVE = ACCENT
 export const TAB_INACTIVE = 'rgba(255,255,255,0.40)'
 export const TAB_HEIGHT = 68
+
+// ── Chat bubble colors ────────────────────────────────────────────────────────
+export const BUBBLE_USER = ACCENT
+export const BUBBLE_AI = SURFACE2
